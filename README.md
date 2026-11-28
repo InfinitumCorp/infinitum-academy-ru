@@ -16,7 +16,7 @@ courses. Get a sanctions and export-control check first, as for ei·det·ic and 
 | Public name | `https://ru-academy.infinitumcorporation.ai` (Cloudflare DNS only, not proxied) |
 | Serving | nginx from `/var/www/infinitum-academy/current` (one directory per source commit, 3 kept) |
 | TLS | Let's Encrypt (webroot, no email), renewed by `certbot.timer`, nginx reloaded by a deploy hook |
-| Build | `npm ci && vite build` (output `dist/client`) on the PC; the server needs no GitHub, npm or Node |
+| Build | `npm ci && vite build` (output `dist/client`) on the PC; the server needs no GitHub or npm |
 
 ## Deploy or upgrade
 
